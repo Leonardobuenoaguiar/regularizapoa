@@ -29,7 +29,7 @@ export default function Footer() {
             rel="noopener noreferrer"
             className="font-semibold transition-colors hover:text-indigo-600"
           >
-            (51) 99866-1062
+            (51) 99144-6413
           </a>
           <a
             href="mailto:catanimoveis@hotmail.com"

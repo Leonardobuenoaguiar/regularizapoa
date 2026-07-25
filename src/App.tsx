@@ -5,6 +5,7 @@ import Process from "./components/Process";
 import Stats from "./components/Stats";
 import CTA from "./components/CTA";
 import Footer from "./components/Footer";
+import WhatsAppButton from "./components/WhatsAppButton";
 
 export default function App() {
   return (
@@ -18,6 +19,7 @@ export default function App() {
         <CTA />
       </main>
       <Footer />
+      <WhatsAppButton />
     </div>
   );
 }

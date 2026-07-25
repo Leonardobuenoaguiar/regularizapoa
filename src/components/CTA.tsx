@@ -37,7 +37,7 @@ export default function CTA() {
 
             <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
               <a
-                href="https://wa.me/5551998661062?text=Ol%C3%A1!%20Quero%20regularizar%20meu%20im%C3%B3vel."
+                href="https://wa.me/5551991446413?text=Ol%C3%A1!%20Quero%20regularizar%20meu%20im%C3%B3vel."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group inline-flex items-center gap-3 rounded-full bg-white px-8 py-4 text-base font-bold text-indigo-700 shadow-xl shadow-indigo-900/30 transition-all hover:-translate-y-0.5 hover:shadow-2xl"
@@ -56,7 +56,7 @@ export default function CTA() {
 
             <div className="mt-8 flex flex-col items-center justify-center gap-3 text-sm font-medium text-indigo-200 sm:flex-row sm:gap-8">
               <a
-                href="https://wa.me/5551998661062"
+                href="https://wa.me/5551991446413"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 transition-colors hover:text-white"
@@ -64,7 +64,7 @@ export default function CTA() {
                 <svg className="h-4 w-4" viewBox="0 0 24 24" fill="currentColor">
                   <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.5 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .3-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5-.1.2-.2.3-.3.5l-.5.5c-.2.2-.3.4-.1.7.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.4 2.6 1.6.3.1.5.1.7-.1.2-.2.8-.9 1-1.2.2-.3.4-.3.7-.2l2 1c.3.1.5.2.6.4 0 .1 0 .7-.2 1.4Z" />
                 </svg>
-                (51) 99866-1062
+                (51) 99144-6413
               </a>
               <a
                 href="mailto:catanimoveis@hotmail.com"

@@ -44,8 +44,8 @@ const problems = [
     span: "",
   },
   {
-    title: "Inventário",
-    desc: "Conduzimos a transferência de bens de forma ágil, organizada e sem desgaste familiar.",
+    title: "IPTU - ITBI",
+    desc: "Processos junto a prefeitura..",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" className="h-6 w-6">
         <path d="M16 3.5a3.5 3.5 0 1 1-8 0 3.5 3.5 0 0 1 8 0" transform="translate(0 4)" />
